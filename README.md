@@ -201,6 +201,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Audio & Media
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
+- [openclips](https://github.com/openclips/skills) - MIT multi-model video, image, audio, and offline HyperFrames creative production plugin and 9-tool MCP server from OpenClips.ai (by Coinis). 14 forkable Style Packs, SQLite FTS5 Brand Memory, and exact upfront Credit quotes (`/plugin marketplace add openclips/skills`).
 
 ### Design UX
 - [brand-guardian](./plugins/brand-guardian)
